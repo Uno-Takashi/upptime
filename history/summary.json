@@ -11,10 +11,28 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 217,
-    "timeDay": 192,
-    "timeWeek": 225,
-    "timeMonth": 206,
+    "timeDay": 210,
+    "timeWeek": 229,
+    "timeMonth": 208,
     "timeYear": 217,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Rakuten Bank 10 Yen Optimization",
+    "url": "https://rakuten-bank-10yen-optimization.u-not.app/",
+    "icon": "https://icons.duckduckgo.com/ip3/rakuten-bank-10yen-optimization.u-not.app.ico",
+    "slug": "rakuten-bank-10-yen-optimization",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 146,
+    "timeDay": 146,
+    "timeWeek": 146,
+    "timeMonth": 146,
+    "timeYear": 146,
     "dailyMinutesDown": {}
   }
 ]
