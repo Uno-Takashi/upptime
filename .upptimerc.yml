@@ -7,6 +7,8 @@ repo: upptime # The name of this repository
 sites:
   - name: Magical Mirai Setlists
     url: https://magicalmirai-setlists.u-not.app/
+  - name: Rakuten Bank 10 Yen Optimization
+    url: https://rakuten-bank-10yen-optimization.u-not.app/
 
 workflowSchedule:
   uptime: "0 * * * *" # 1 時間に 1 回 死活監視
